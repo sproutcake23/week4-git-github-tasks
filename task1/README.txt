@@ -7,3 +7,5 @@ Module 3: Advanced Git and Project-Based Scenarios).
 
 Task 1: Getting Started with Git
 - Initialize a repository, track changes, commit, and undo basic changes.
+- Modify a tracked file, inspect unstaged and staged diffs, then commit.
+- Add a Python script (hello.py) in a separate commit.
