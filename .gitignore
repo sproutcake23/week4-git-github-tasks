@@ -1,0 +1,11 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Logs and local virtual environments
+*.log
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
