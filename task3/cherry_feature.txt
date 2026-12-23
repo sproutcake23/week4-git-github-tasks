@@ -1,0 +1,5 @@
+Cherry-picked Feature
+=====================
+
+Small self-contained feature committed on branch cherry-source and applied to main
+with `git cherry-pick <commit>` (Task 3.4).
