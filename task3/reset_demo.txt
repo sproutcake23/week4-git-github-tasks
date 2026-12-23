@@ -1,3 +1,4 @@
 Reset demo - line 1
 Reset demo - line 2
 Reset demo - line 3
+Stashed uncommitted line (Task 3.5)
