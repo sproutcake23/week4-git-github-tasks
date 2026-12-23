@@ -9,4 +9,4 @@ Task 1: Getting Started with Git
 - Initialize a repository, track changes, commit, and undo basic changes.
 - Modify a tracked file, inspect unstaged and staged diffs, then commit.
 - Add a Python script (hello.py) in a separate commit.
-- Merge feature-A into main (Task 2.2).
+- Merge feature-A into main (Task 2.2) -- main version of the shared line.
