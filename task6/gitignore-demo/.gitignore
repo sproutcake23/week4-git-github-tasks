@@ -1,0 +1,6 @@
+# Task 6.2: Ignore logs, Python bytecode, Java Maven build output and Node dependencies
+*.log
+__pycache__/
+*.pyc
+target/
+node_modules/
