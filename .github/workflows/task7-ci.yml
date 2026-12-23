@@ -1,0 +1,23 @@
+name: Task 7 CI
+
+on:
+  push:
+    paths:
+      - "task7/**"
+      - ".github/workflows/task7-ci.yml"
+  pull_request:
+    paths:
+      - "task7/**"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python3 -m unittest discover -s task7/tests -v
+      - name: Smoke test CLI
+        run: python3 task7/todo.py --help
