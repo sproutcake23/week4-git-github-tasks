@@ -1,0 +1,41 @@
+=== SOFT RESET (HEAD~1) ===
+--- git status --short ---
+M  task3/reset_demo.txt
+?? task3/history_graph.txt
+?? task3/history_names.txt
+?? task3/history_stat.txt
+--- git diff --cached --stat ---
+ task3/reset_demo.txt | 1 +
+ 1 file changed, 1 insertion(+)
+--- git log --oneline -2 ---
+cfb5b2e Task 3.3: Reset demo commit 3
+4a55e4f Task 3.3: Reset demo commit 2
+=== MIXED RESET (HEAD~1, default) ===
+Unstaged changes after reset:
+M	task3/reset_demo.txt
+--- git status --short ---
+ M task3/reset_demo.txt
+?? task3/history_graph.txt
+?? task3/history_names.txt
+?? task3/history_stat.txt
+?? task3/reset_observations.txt
+--- git diff --stat ---
+ task3/reset_demo.txt | 1 +
+ 1 file changed, 1 insertion(+)
+--- git diff --cached --stat (empty) ---
+--- git log --oneline -2 ---
+cfb5b2e Task 3.3: Reset demo commit 3
+4a55e4f Task 3.3: Reset demo commit 2
+=== HARD RESET (HEAD~1) ===
+HEAD is now at cfb5b2e Task 3.3: Reset demo commit 3
+--- git status --short ---
+?? task3/history_graph.txt
+?? task3/history_names.txt
+?? task3/history_stat.txt
+?? task3/reset_observations.txt
+--- tail of reset_demo.txt ---
+Reset demo - line 2
+Reset demo - line 3
+--- git log --oneline -2 ---
+cfb5b2e Task 3.3: Reset demo commit 3
+4a55e4f Task 3.3: Reset demo commit 2

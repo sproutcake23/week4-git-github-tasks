@@ -1,0 +1,29 @@
+56050a8 Task 2.3: Resolve merge conflict in task1/README.txt
+d71abc9 Task 2.3: feature-A edits same line differently
+ task1/README.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+7ddde6c Task 2.3: Main edits shared line (diverges from feature-A)
+ task1/README.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+f7525bd Task 2.3: Modify same line differently on feature-A
+ task1/README.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+d76e4f4 Task 2.3: Modify shared line on main
+ task1/README.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+7d52919 Task 2.2: Merge feature-A into main
+6a5f667 Task 2.2: Update README.txt on main before merging
+ task1/README.txt | 1 +
+ 1 file changed, 1 insertion(+)
+853ca9a Task 2.1: Add featureA.txt on feature-A
+ task2/featureA.txt | 4 ++++
+ 1 file changed, 4 insertions(+)
+e60bee0 Task 1.2: Add hello.py
+ task1/hello.py | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+f4aceaf Task 1.2: Document modifying and tracking changes in README.txt
+ task1/README.txt | 2 ++
+ 1 file changed, 2 insertions(+)
+3ecda54 Task 1.1: Initialize project and add README.txt
+ task1/README.txt | 9 +++++++++
+ 1 file changed, 9 insertions(+)

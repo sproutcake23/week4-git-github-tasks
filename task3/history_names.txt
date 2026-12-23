@@ -1,0 +1,11 @@
+56050a8 (HEAD -> main) Task 2.3: Resolve merge conflict in task1/README.txt
+d71abc9 Task 2.3: feature-A edits same line differently
+7ddde6c Task 2.3: Main edits shared line (diverges from feature-A)
+f7525bd Task 2.3: Modify same line differently on feature-A
+d76e4f4 Task 2.3: Modify shared line on main
+7d52919 Task 2.2: Merge feature-A into main
+6a5f667 Task 2.2: Update README.txt on main before merging
+853ca9a Task 2.1: Add featureA.txt on feature-A
+e60bee0 Task 1.2: Add hello.py
+f4aceaf Task 1.2: Document modifying and tracking changes in README.txt
+3ecda54 Task 1.1: Initialize project and add README.txt
