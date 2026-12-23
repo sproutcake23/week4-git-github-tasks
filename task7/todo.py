@@ -32,7 +32,8 @@ if __name__ == "__main__":
     command_modules = discover_commands()
     args = parser.parse_args()
     if args.command is None:
-        raise ValueError("BUG-XYZ: no command provided (known bug for Task 7.4)")
+        parser.print_help()
+        sys.exit(0)
     tasks = load_tasks()
     handler = next(m for m in command_modules if m.__name__.endswith(
         f".{args.command}_cmd"))
