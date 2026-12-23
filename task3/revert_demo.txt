@@ -1,0 +1,3 @@
+Task 3.2 - Revert demo
+This file is added by a commit that will be reverted with `git revert`.
+Reverting creates a NEW commit that undoes the change while preserving history.
