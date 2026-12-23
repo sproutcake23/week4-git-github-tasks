@@ -27,6 +27,8 @@ def main():
     p = sub.add_parser('add')
     p.add_argument('desc')
     sub.add_parser('view')
+    p = sub.add_parser('delete')
+    p.add_argument('id', type=int)
     args = parser.parse_args()
     if args.cmd is None:
         parser.print_help()
@@ -40,6 +42,9 @@ def main():
         for t in tasks:
             mark = 'x' if t['done'] else ' '
             print(f'[{mark}] {t["id"]}: {t["desc"]}')
+    elif args.cmd == 'delete':
+        tasks = [t for t in tasks if t['id'] != args.id]
+        print(f'Deleted #{args.id}')
     save(tasks)
 
 
