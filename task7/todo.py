@@ -33,8 +33,7 @@ def main():
     p.add_argument('id', type=int)
     args = parser.parse_args()
     if args.cmd is None:
-        parser.print_help()
-        return
+        raise ValueError('BUG-XYZ: no command provided')
     tasks = load()
     if args.cmd == 'add':
         tid = max((t['id'] for t in tasks), default=0) + 1
