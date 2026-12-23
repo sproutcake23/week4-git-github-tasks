@@ -1,0 +1,4 @@
+Feature A
+=========
+
+This file was created on branch feature-A for Task 2.1 (Create and Switch Branches).
